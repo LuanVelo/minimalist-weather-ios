@@ -1,0 +1,51 @@
+name: MinimalistWeather
+options:
+  bundleIdPrefix: com.minimalistweather
+  deploymentTarget:
+    iOS: "17.0"
+  xcodeVersion: "15.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: 5.9
+    TARGETED_DEVICE_FAMILY: "1"
+    IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+    ENABLE_BITCODE: NO
+
+targets:
+  MinimalistWeather:
+    type: application
+    platform: iOS
+    sources:
+      - path: MinimalistWeather
+        excludes:
+          - "Resources/Info.plist"
+    resources:
+      - path: MinimalistWeather/Resources
+    info:
+      path: MinimalistWeather/Resources/Info.plist
+      properties:
+        NSLocationWhenInUseUsageDescription: "Para mostrar o tempo da sua cidade"
+        NSUserNotificationUsageDescription: "Para te lembrar de ver o tempo toda manhã"
+        BGTaskSchedulerPermittedIdentifiers:
+          - "com.minimalistweather.refresh"
+        UIBackgroundModes:
+          - fetch
+          - processing
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.minimalistweather.app
+        INFOPLIST_FILE: MinimalistWeather/Resources/Info.plist
+        DEVELOPMENT_TEAM: ""
+    entitlements:
+      path: MinimalistWeather/MinimalistWeather.entitlements
+    dependencies:
+      # WeatherKit requer conta Apple Developer paga. Descomente quando tiver a conta:
+      # - sdk: WeatherKit.framework
+      - sdk: CoreLocation.framework
+      - sdk: UserNotifications.framework
+      - sdk: BackgroundTasks.framework

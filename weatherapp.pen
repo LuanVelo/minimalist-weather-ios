@@ -1,0 +1,38 @@
+{
+  "version": "2.8",
+  "children": [
+    {
+      "type": "frame",
+      "id": "QHKku",
+      "x": 345,
+      "y": -253,
+      "name": "home",
+      "clip": true,
+      "width": 375,
+      "height": 812,
+      "fill": [
+        "#FFFFFF",
+        {
+          "type": "gradient",
+          "gradientType": "linear",
+          "enabled": true,
+          "rotation": 0,
+          "size": {
+            "height": 1
+          },
+          "colors": [
+            {
+              "color": "#ededed",
+              "position": 0
+            },
+            {
+              "color": "#ffffffff",
+              "position": 1
+            }
+          ]
+        }
+      ],
+      "layout": "none"
+    }
+  ]
+}

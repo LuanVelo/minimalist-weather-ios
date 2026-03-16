@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- WeatherKit requer conta Apple Developer paga ($99/ano).          -->
+	<!-- Para ativar: descomente a linha abaixo e adicione a capability   -->
+	<!-- WeatherKit em Xcode > Signing & Capabilities.                   -->
+	<!-- <key>com.apple.developer.weatherkit</key><true/>                 -->
+</dict>
+</plist>
